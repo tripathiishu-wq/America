@@ -1,57 +1,57 @@
 {
- "asof": "2026-11-29",
+ "asof": "2026-12-06",
  "stats": {
-  "ra_rows": 198174,
+  "ra_rows": 198244,
   "out_of_range": 4,
   "kept": 142068
  },
  "status_codes": {
   "C": 142072,
-  "A": 15935,
-  "T": 8912,
-  "I": 12788,
-  "G": 18454,
+  "A": 15941,
+  "T": 8913,
+  "I": 12806,
+  "G": 18499,
   "": 13
  },
  "per_owner": {
-  "amt": 19643,
-  "vz": 9628,
-  "cci": 20727,
-  "rest": 58211,
-  "oth": 14179,
-  "sba": 14136,
-  "tmo": 1537,
-  "vb": 2124,
-  "att": 1883
+  "amt": 19634,
+  "vz": 9629,
+  "cci": 20732,
+  "rest": 58223,
+  "oth": 14198,
+  "sba": 14133,
+  "tmo": 1532,
+  "vb": 2103,
+  "att": 1884
  },
  "structure_types": [
   [
    "TOWER",
-   50949
+   50881
   ],
   [
    "LTOWER",
-   30007
+   30047
   ],
   [
    "MTOWER",
-   19389
+   19409
   ],
   [
    "GTOWER",
-   18013
+   18038
   ],
   [
    "POLE",
-   9757
+   9754
   ],
   [
    "",
-   3524
+   3515
   ],
   [
    "MAST",
-   2324
+   2319
   ],
   [
    "BANT",
@@ -63,19 +63,19 @@
   ],
   [
    "B",
-   715
+   714
   ],
   [
    "TANK",
-   661
+   663
   ],
   [
    "UPOLE",
-   593
+   591
   ],
   [
    "TREE",
-   426
+   427
   ],
   [
    "3TA2",
@@ -87,7 +87,7 @@
   ],
   [
    "2TA1",
-   285
+   284
   ],
   [
    "3TA3",
@@ -95,7 +95,7 @@
   ],
   [
    "2TA2",
-   281
+   280
   ],
   [
    "4TA1",
@@ -115,7 +115,7 @@
   ],
   [
    "BMAST",
-   98
+   99
   ],
   [
    "BPOLE",
@@ -130,19 +130,19 @@
   "amt": [
    [
     "AMERICAN TOWERS LLC",
-    12553
+    12595
    ],
    [
     "AMERICAN TOWERS, LLC",
-    3211
+    3186
    ],
    [
     "AMERICAN TOWERS, LLC.",
-    3135
+    3114
    ],
    [
     "SPECTRASITE COMMUNICATIONS, LLC. THROUGH AMERICAN TOWERS, LLC.",
-    537
+    533
    ],
    [
     "ATC OUTDOOR DAS, LLC",
@@ -150,7 +150,7 @@
    ],
    [
     "GLOBAL TOWER, LLC. THROUGH AMERICAN TOWERS, LLC",
-    44
+    43
    ],
    [
     "AMERICAN TOWER, LLC",
@@ -180,11 +180,11 @@
   "vz": [
    [
     "CELLCO PARTNERSHIP",
-    5124
+    5129
    ],
    [
     "ALLTEL CORPORATION",
-    3307
+    3305
    ],
    [
     "VERIZON WIRELESS OF THE EAST LP",
@@ -196,7 +196,7 @@
    ],
    [
     "GTE MOBILNET OF CALIFORNIA LIMITED PARTNERSHIP",
-    96
+    95
    ],
    [
     "BELL ATLANTIC MOBILE SYSTEMS OF ALLENTOWN, INC",
@@ -211,11 +211,11 @@
     81
    ],
    [
-    "ALLTEL COMMUNICATIONS, LLC",
-    56
+    "GTE MOBILNET OF INDIANA LIMITED PARTNERSHIP",
+    55
    ],
    [
-    "GTE MOBILNET OF INDIANA LIMITED PARTNERSHIP",
+    "ALLTEL COMMUNICATIONS, LLC",
     55
    ],
    [
@@ -230,7 +230,7 @@
   "cci": [
    [
     "CROWN CASTLE",
-    20414
+    20428
    ],
    [
     "CROWN CASTLE INC",
@@ -238,7 +238,7 @@
    ],
    [
     "CROWN CASTLE FIBER, LLC",
-    62
+    63
    ],
    [
     "CROWN CASTLE INC.",
@@ -249,42 +249,30 @@
     15
    ],
    [
-    "CCATT LLC",
-    4
-   ],
-   [
-    "GLOBAL SIGNAL ACQUISITIONS LLC",
-    3
-   ],
-   [
     "CROWN ATLANTIC COMPANY, LLC",
-    2
-   ],
-   [
-    "CROWN CASTLE GT COMPANY, LLC",
-    2
-   ],
-   [
-    "CROWN CASTLE FIBER, LLC ON BEHALF OF PINAL COUNTY PUBLIC WORKS",
     1
    ],
    [
     "CROWN COMMUNICATION INC",
+    1
+   ],
+   [
+    "CROWN CASTLE FIBER, LLC ON BEHALF OF PINAL COUNTY PUBLIC WORKS",
     1
    ]
   ],
   "rest": [
    [
     "WILKINSON BARKER KNAUER, LLP",
-    4242
+    4244
    ],
    [
     "",
-    2911
+    2908
    ],
    [
     "VB-S1 ASSETS, LLC",
-    1754
+    1777
    ],
    [
     "BNSF RAILWAY CO.",
@@ -296,11 +284,11 @@
    ],
    [
     "UNION PACIFIC RAILROAD COMPANY",
-    643
+    640
    ],
    [
     "VB BTS III, LLC",
-    534
+    535
    ],
    [
     "LOS ANGELES SMSA LIMITED PARTNERSHIP",
@@ -308,11 +296,11 @@
    ],
    [
     "GCI COMMUNICATION CORP",
-    388
+    389
    ],
    [
     "CITYSWITCH II, LLC",
-    354
+    355
    ],
    [
     "US ARMY CORPS OF ENGINEERS",
@@ -326,7 +314,7 @@
   "oth": [
    [
     "TILLMAN INFRASTRUCTURE, LLC",
-    2444
+    2445
    ],
    [
     "SKYWAY TOWERS, LLC",
@@ -334,7 +322,7 @@
    ],
    [
     "THE TOWERS, LLC",
-    556
+    566
    ],
    [
     "K2 TOWERS III, LLC",
@@ -350,11 +338,11 @@
    ],
    [
     "CTI TOWERS ASSETS II, LLC",
-    417
+    416
    ],
    [
     "HARMONI TOWERS LLC",
-    340
+    341
    ],
    [
     "TOWERCO 2013 LLC",
@@ -362,7 +350,7 @@
    ],
    [
     "DIAMOND TOWERS V LLC",
-    313
+    314
    ],
    [
     "UNITI TOWERS LLC",
@@ -376,7 +364,7 @@
   "sba": [
    [
     "SBA TOWERS II LLC",
-    1993
+    1992
    ],
    [
     "SBA 2012 TC ASSETS, LLC",
@@ -384,7 +372,7 @@
    ],
    [
     "SBA STRUCTURES, LLC",
-    1502
+    1501
    ],
    [
     "SBA PROPERTIES, LLC",
@@ -392,11 +380,11 @@
    ],
    [
     "SBA TOWERS, LLC",
-    1358
+    1360
    ],
    [
     "SBA MONARCH TOWERS I, LLC",
-    971
+    969
    ],
    [
     "SBA MONARCH TOWERS III, LLC",
@@ -426,7 +414,7 @@
   "tmo": [
    [
     "T-MOBILE WEST LLC",
-    865
+    864
    ],
    [
     "T-MOBILE NORTHEAST LLC",
@@ -441,12 +429,12 @@
     121
    ],
    [
-    "MIDWEST MOBILE RADIO SERVICE",
+    "T-MOBILE USA, INC.",
     24
    ],
    [
-    "T-MOBILE USA, INC.",
-    24
+    "MIDWEST MOBILE RADIO SERVICE",
+    21
    ],
    [
     "SPRINTCOM. INC.",
@@ -462,7 +450,7 @@
    ],
    [
     "T-MOBILE PUERTO RICO LLC",
-    8
+    7
    ],
    [
     "POWERTEL, INC.",
@@ -488,11 +476,11 @@
    ],
    [
     "VERTICAL BRIDGE DEVELOPMENT, LLC",
-    222
+    221
    ],
    [
     "VERTICAL BRIDGE NTCF, LLC",
-    197
+    198
    ],
    [
     "VERTICAL BRIDGE REIT, LLC",
@@ -500,11 +488,11 @@
    ],
    [
     "VERTICAL BRIDGE TOWERS V, LLC",
-    181
+    179
    ],
    [
     "VERTICAL BRIDGE",
-    177
+    176
    ],
    [
     "VERTICAL BRIDGE TOWERS, LLC",
@@ -512,32 +500,32 @@
    ],
    [
     "VERTICAL BRIDGE TOWERS III, LLC",
-    66
-   ],
-   [
-    "VERTICAL BRIDGE REIT LLC",
-    45
+    67
    ],
    [
     "VERTICAL BRIDGE VBTS, LLC",
     37
+   ],
+   [
+    "VERTICAL BRIDGE REIT LLC",
+    26
    ]
   ],
   "att": [
    [
     "AT&T MOBILITY SERVICES LLC",
-    1844
+    1845
    ],
    [
     "AT&T MOBILITY LLC",
     9
    ],
    [
-    "AT&T GOVERNMENT SOLUTIONS, INC",
+    "BELLSOUTH MOBILITY INC",
     5
    ],
    [
-    "BELLSOUTH MOBILITY INC",
+    "AT&T GOVERNMENT SOLUTIONS, INC",
     5
    ],
    [
@@ -549,14 +537,6 @@
     2
    ],
    [
-    "AT&T MOBILITY SPECTRUM LLC",
-    2
-   ],
-   [
-    "AT&T GOVERNMENT SOLUTIONS, INC.",
-    2
-   ],
-   [
     "BELLSOUTH PERSONAL COMMUNICATIONS INC  DBA =  BELLSOUTH MOBILITY DCS",
     2
    ],
@@ -565,11 +545,19 @@
     2
    ],
    [
-    "CINGULAR WIRELESS OF TEXAS RSA #11 LIMITED PARTNERSHIP",
+    "AT&T MOBILITY SPECTRUM LLC",
+    2
+   ],
+   [
+    "AT&T GOVERNMENT SOLUTIONS, INC.",
+    2
+   ],
+   [
+    "AT&T MOBILITY, LLC",
     1
    ],
    [
-    "AT&T MOBILITY WIRELESS OPERATIONS HOLDINGS INC.",
+    "CINGULAR WIRELESS OF TEXAS RSA #11 LIMITED PARTNERSHIP",
     1
    ]
   ]
@@ -579,35 +567,35 @@
    "rest": 8
   },
   "AK": {
-   "rest": 986,
+   "rest": 987,
    "vb": 147,
    "att": 120,
    "oth": 70,
    "amt": 66,
-   "cci": 37,
    "sba": 34,
+   "cci": 37,
    "vz": 24
   },
   "AL": {
-   "rest": 1379,
+   "rest": 1380,
    "cci": 907,
-   "amt": 722,
-   "vb": 31,
-   "sba": 629,
-   "oth": 590,
+   "amt": 720,
+   "vb": 29,
    "vz": 261,
    "att": 36,
-   "tmo": 3
+   "sba": 629,
+   "tmo": 3,
+   "oth": 593
   },
   "AR": {
    "vz": 365,
    "amt": 339,
-   "oth": 498,
+   "oth": 499,
    "rest": 1061,
    "att": 17,
    "cci": 284,
-   "sba": 464,
    "vb": 46,
+   "sba": 464,
    "tmo": 5
   },
   "AS": {
@@ -615,86 +603,86 @@
   },
   "AZ": {
    "cci": 276,
-   "rest": 733,
+   "rest": 730,
    "amt": 139,
    "tmo": 48,
    "vb": 37,
-   "oth": 177,
-   "sba": 160,
+   "oth": 178,
+   "sba": 161,
    "vz": 191,
    "att": 33
   },
   "CA": {
-   "oth": 255,
-   "cci": 1047,
-   "amt": 500,
+   "oth": 256,
+   "cci": 1048,
+   "amt": 499,
    "tmo": 447,
    "rest": 3078,
    "att": 345,
    "vz": 271,
-   "vb": 44,
-   "sba": 881
+   "vb": 41,
+   "sba": 879
   },
   "CO": {
    "vz": 88,
    "rest": 866,
-   "cci": 131,
    "oth": 212,
+   "cci": 131,
    "amt": 100,
    "vb": 59,
    "sba": 114,
-   "tmo": 17,
-   "att": 26
+   "att": 26,
+   "tmo": 17
   },
   "CT": {
-   "sba": 130,
-   "rest": 179,
    "cci": 50,
-   "amt": 64,
-   "tmo": 3,
-   "vz": 9,
-   "oth": 33,
+   "rest": 179,
    "att": 7,
-   "vb": 8
+   "amt": 64,
+   "oth": 33,
+   "sba": 130,
+   "vz": 9,
+   "vb": 8,
+   "tmo": 3
   },
   "DC": {
    "rest": 13,
+   "amt": 3,
+   "sba": 4,
    "att": 2,
    "tmo": 2,
-   "sba": 4,
    "oth": 2,
-   "amt": 3,
    "vz": 2
   },
   "DE": {
    "cci": 24,
    "amt": 30,
-   "sba": 37,
-   "rest": 86,
    "tmo": 8,
+   "rest": 86,
+   "sba": 37,
+   "oth": 25,
    "vb": 7,
-   "vz": 17,
-   "oth": 25
+   "vz": 17
   },
   "FL": {
-   "cci": 1605,
-   "vz": 582,
+   "cci": 1606,
+   "vz": 581,
    "amt": 1040,
-   "rest": 2053,
+   "rest": 2056,
    "sba": 660,
    "oth": 397,
    "att": 176,
-   "tmo": 59,
-   "vb": 94
+   "vb": 93,
+   "tmo": 59
   },
   "GA": {
-   "amt": 1008,
+   "amt": 1009,
    "cci": 1067,
-   "rest": 1664,
+   "rest": 1665,
    "sba": 772,
-   "vz": 514,
+   "vz": 515,
    "att": 144,
-   "oth": 533,
+   "oth": 536,
    "vb": 32,
    "tmo": 4
   },
@@ -704,54 +692,54 @@
   "HI": {
    "vz": 47,
    "amt": 19,
-   "cci": 58,
+   "cci": 59,
    "rest": 103,
-   "sba": 15,
-   "tmo": 34,
    "att": 10,
-   "oth": 6
+   "oth": 6,
+   "tmo": 34,
+   "sba": 15
   },
   "IA": {
    "tmo": 6,
-   "oth": 297,
+   "oth": 299,
    "vz": 199,
-   "rest": 2015,
+   "rest": 2017,
    "cci": 154,
    "sba": 167,
    "amt": 308,
-   "vb": 119,
+   "vb": 117,
    "att": 8
   },
   "ID": {
    "vz": 95,
    "rest": 437,
    "cci": 94,
-   "sba": 79,
-   "amt": 103,
    "att": 16,
    "tmo": 11,
    "oth": 84,
-   "vb": 11
+   "amt": 103,
+   "vb": 11,
+   "sba": 79
   },
   "IL": {
    "amt": 784,
-   "oth": 550,
+   "oth": 549,
    "cci": 659,
-   "rest": 2246,
-   "vb": 145,
+   "rest": 2249,
+   "vb": 143,
    "vz": 205,
    "att": 90,
    "sba": 456,
    "tmo": 33
   },
   "IN": {
-   "cci": 822,
+   "cci": 821,
    "vz": 213,
-   "amt": 455,
+   "amt": 454,
    "sba": 390,
-   "rest": 1336,
+   "rest": 1337,
    "att": 35,
-   "oth": 520,
+   "oth": 518,
    "vb": 28,
    "tmo": 2
   },
@@ -761,28 +749,28 @@
    "rest": 1557,
    "sba": 246,
    "oth": 292,
+   "att": 7,
    "cci": 153,
    "tmo": 12,
-   "att": 7,
    "vb": 15
   },
   "KY": {
    "cci": 525,
    "amt": 264,
-   "rest": 1229,
-   "sba": 207,
-   "oth": 355,
+   "rest": 1230,
+   "oth": 356,
+   "sba": 208,
    "vz": 258,
-   "att": 34,
    "tmo": 5,
-   "vb": 24
+   "vb": 23,
+   "att": 34
   },
   "LA": {
    "cci": 588,
-   "rest": 1251,
+   "rest": 1252,
    "sba": 549,
    "att": 52,
-   "amt": 487,
+   "amt": 486,
    "vz": 332,
    "oth": 422,
    "vb": 29
@@ -794,9 +782,9 @@
    "sba": 170,
    "vz": 27,
    "oth": 130,
-   "tmo": 21,
+   "att": 5,
    "vb": 12,
-   "att": 5
+   "tmo": 21
   },
   "MD": {
    "cci": 191,
@@ -804,10 +792,10 @@
    "amt": 213,
    "oth": 80,
    "sba": 146,
-   "tmo": 10,
-   "vz": 41,
    "att": 13,
-   "vb": 24
+   "vb": 24,
+   "vz": 41,
+   "tmo": 10
   },
   "ME": {
    "rest": 448,
@@ -816,42 +804,42 @@
    "vz": 9,
    "oth": 55,
    "sba": 73,
+   "vb": 7,
    "tmo": 1,
-   "att": 5,
-   "vb": 7
+   "att": 5
   },
   "MI": {
-   "amt": 844,
-   "rest": 1636,
+   "amt": 845,
+   "rest": 1637,
    "vz": 593,
    "sba": 533,
-   "vb": 93,
-   "oth": 450,
+   "vb": 92,
+   "oth": 451,
    "cci": 360,
-   "tmo": 9,
-   "att": 35
+   "att": 35,
+   "tmo": 9
   },
   "MN": {
    "cci": 234,
-   "rest": 1542,
+   "rest": 1541,
    "amt": 372,
-   "oth": 199,
+   "oth": 200,
    "vb": 33,
    "sba": 305,
-   "vz": 285,
    "tmo": 14,
-   "att": 14
+   "att": 14,
+   "vz": 285
   },
   "MO": {
    "cci": 476,
-   "oth": 670,
-   "rest": 1888,
+   "oth": 671,
+   "rest": 1889,
    "amt": 660,
    "vz": 340,
    "sba": 383,
-   "tmo": 51,
-   "vb": 46,
-   "att": 20
+   "tmo": 48,
+   "att": 21,
+   "vb": 45
   },
   "MP": {
    "rest": 10
@@ -859,100 +847,100 @@
   "MS": {
    "amt": 981,
    "cci": 503,
-   "rest": 1155,
+   "rest": 1154,
    "sba": 486,
-   "oth": 378,
-   "att": 19,
    "vz": 243,
+   "oth": 380,
+   "att": 19,
    "vb": 21,
    "tmo": 1
   },
   "MT": {
-   "rest": 657,
+   "rest": 660,
    "amt": 97,
-   "vb": 24,
    "sba": 30,
    "cci": 88,
    "vz": 12,
    "oth": 129,
+   "vb": 21,
    "att": 8,
    "tmo": 6
   },
   "NC": {
    "cci": 795,
-   "rest": 1698,
+   "rest": 1701,
    "amt": 1001,
    "vz": 205,
    "vb": 35,
-   "sba": 419,
+   "sba": 420,
    "att": 23,
-   "oth": 349,
+   "oth": 348,
    "tmo": 2
   },
   "ND": {
    "oth": 153,
    "cci": 103,
-   "sba": 57,
-   "rest": 811,
+   "rest": 809,
    "att": 10,
+   "sba": 57,
    "amt": 48,
-   "vz": 10,
+   "vz": 11,
    "vb": 21
   },
   "NE": {
-   "rest": 1235,
-   "vb": 35,
+   "rest": 1236,
+   "vb": 34,
    "sba": 49,
    "amt": 190,
-   "vz": 193,
-   "oth": 315,
+   "vz": 194,
+   "oth": 316,
    "cci": 51,
-   "tmo": 3,
-   "att": 3
+   "att": 3,
+   "tmo": 3
   },
   "NH": {
    "rest": 171,
    "cci": 40,
-   "sba": 56,
    "amt": 48,
+   "oth": 85,
+   "sba": 56,
+   "vb": 16,
    "tmo": 6,
    "vz": 8,
-   "oth": 86,
-   "att": 1,
-   "vb": 16
+   "att": 1
   },
   "NJ": {
    "cci": 201,
    "rest": 445,
    "att": 28,
-   "sba": 142,
-   "tmo": 67,
-   "vz": 23,
    "amt": 140,
+   "vz": 23,
+   "oth": 72,
    "vb": 7,
-   "oth": 72
+   "sba": 142,
+   "tmo": 67
   },
   "NM": {
    "rest": 543,
    "sba": 55,
    "amt": 294,
    "att": 13,
-   "oth": 89,
+   "oth": 88,
    "cci": 115,
-   "vb": 19,
+   "vb": 18,
    "vz": 49,
    "tmo": 5
   },
   "NV": {
    "vz": 76,
    "cci": 155,
-   "rest": 344,
+   "rest": 341,
    "amt": 111,
    "att": 34,
-   "oth": 63,
+   "oth": 62,
    "sba": 124,
-   "tmo": 16,
-   "vb": 4
+   "vb": 4,
+   "tmo": 16
   },
   "NY": {
    "att": 28,
@@ -967,19 +955,19 @@
   },
   "OH": {
    "cci": 971,
-   "amt": 1000,
-   "vz": 946,
+   "amt": 999,
+   "vz": 944,
    "oth": 728,
-   "rest": 1861,
-   "vb": 106,
+   "rest": 1862,
+   "vb": 105,
    "att": 76,
-   "sba": 475,
+   "sba": 474,
    "tmo": 6
   },
   "OK": {
    "cci": 423,
-   "oth": 517,
-   "rest": 2029,
+   "oth": 518,
+   "rest": 2030,
    "att": 31,
    "amt": 584,
    "sba": 447,
@@ -988,172 +976,172 @@
    "tmo": 4
   },
   "OR": {
-   "rest": 666,
+   "rest": 665,
    "vz": 108,
    "cci": 270,
-   "sba": 83,
+   "sba": 82,
+   "vb": 24,
    "amt": 156,
-   "tmo": 42,
-   "oth": 72,
    "att": 17,
-   "vb": 24
+   "tmo": 42,
+   "oth": 72
   },
   "PA": {
-   "rest": 1531,
-   "sba": 461,
-   "amt": 494,
+   "rest": 1529,
+   "sba": 460,
+   "amt": 493,
    "cci": 809,
    "vz": 268,
    "oth": 332,
-   "tmo": 76,
+   "att": 28,
    "vb": 41,
-   "att": 28
+   "tmo": 76
   },
   "PR": {
    "sba": 93,
-   "rest": 263,
+   "rest": 264,
    "cci": 179,
-   "tmo": 8,
-   "amt": 123,
+   "tmo": 7,
    "oth": 102,
+   "amt": 123,
    "att": 1
   },
   "RI": {
    "rest": 66,
    "amt": 65,
    "cci": 33,
-   "sba": 34,
    "oth": 18,
-   "tmo": 6,
+   "sba": 34,
+   "vb": 3,
    "att": 3,
-   "vz": 4,
-   "vb": 3
+   "tmo": 6,
+   "vz": 4
   },
   "SC": {
    "rest": 1149,
    "cci": 741,
    "amt": 710,
    "att": 49,
+   "vz": 132,
    "sba": 361,
-   "vz": 133,
-   "oth": 247,
    "vb": 20,
+   "oth": 248,
    "tmo": 3
   },
   "SD": {
    "cci": 129,
    "att": 17,
-   "rest": 581,
    "amt": 61,
-   "sba": 27,
+   "rest": 581,
    "oth": 111,
-   "vz": 3,
+   "sba": 27,
+   "vb": 19,
    "tmo": 2,
-   "vb": 19
+   "vz": 3
   },
   "TN": {
-   "rest": 1309,
+   "rest": 1310,
    "cci": 1035,
+   "amt": 383,
    "sba": 475,
-   "amt": 385,
    "vz": 202,
-   "tmo": 9,
-   "att": 20,
    "oth": 267,
-   "vb": 49
+   "att": 20,
+   "vb": 50,
+   "tmo": 9
   },
   "TX": {
-   "amt": 2195,
-   "cci": 2462,
-   "vz": 971,
-   "oth": 1830,
-   "rest": 5614,
+   "amt": 2194,
+   "cci": 2463,
+   "vz": 972,
+   "oth": 1834,
+   "rest": 5609,
    "att": 137,
-   "sba": 1151,
-   "tmo": 106,
-   "vb": 166
+   "sba": 1150,
+   "vb": 166,
+   "tmo": 106
   },
   "UT": {
    "cci": 121,
    "rest": 394,
-   "vz": 88,
    "vb": 15,
-   "sba": 69,
+   "vz": 88,
    "amt": 105,
+   "att": 11,
    "oth": 56,
-   "tmo": 15,
-   "att": 11
+   "sba": 69,
+   "tmo": 15
   },
   "VA": {
    "sba": 411,
    "vz": 185,
    "cci": 485,
    "amt": 421,
-   "rest": 1151,
+   "rest": 1152,
    "att": 16,
-   "oth": 254,
-   "tmo": 23,
-   "vb": 16
+   "oth": 256,
+   "vb": 15,
+   "tmo": 23
   },
   "VI": {
-   "sba": 17,
    "rest": 20,
+   "sba": 17,
+   "att": 2,
    "amt": 9,
-   "oth": 4,
-   "att": 2
+   "oth": 4
   },
   "VT": {
-   "sba": 30,
    "rest": 54,
-   "vz": 12,
+   "sba": 30,
    "amt": 25,
-   "tmo": 7,
    "cci": 2,
    "oth": 23,
+   "vz": 12,
+   "tmo": 7,
    "vb": 2
   },
   "WA": {
-   "cci": 420,
-   "rest": 1161,
-   "vz": 114,
-   "amt": 223,
+   "cci": 422,
+   "rest": 1162,
+   "vz": 115,
+   "amt": 222,
    "sba": 129,
-   "att": 22,
-   "tmo": 241,
    "oth": 157,
-   "vb": 61
+   "vb": 61,
+   "att": 22,
+   "tmo": 240
   },
   "WI": {
-   "rest": 2368,
-   "vb": 236,
+   "rest": 2369,
+   "vb": 235,
    "sba": 371,
-   "cci": 105,
-   "vz": 120,
-   "oth": 409,
    "amt": 311,
-   "tmo": 7,
-   "att": 16
+   "oth": 409,
+   "vz": 120,
+   "cci": 105,
+   "att": 16,
+   "tmo": 7
   },
   "WV": {
    "rest": 649,
    "att": 11,
    "cci": 260,
-   "amt": 218,
-   "sba": 169,
    "vz": 99,
    "oth": 90,
+   "amt": 218,
+   "sba": 169,
    "vb": 5
   },
   "WY": {
    "rest": 362,
    "cci": 45,
    "amt": 44,
-   "vz": 33,
-   "att": 9,
    "oth": 54,
-   "sba": 8,
-   "vb": 24,
-   "tmo": 1
+   "vb": 23,
+   "vz": 33,
+   "tmo": 1,
+   "att": 9,
+   "sba": 8
   }
  },
  "info": {
@@ -1164,27 +1152,27 @@
    ],
    [
     "CO.dat",
-    16295015
+    16300647
    ],
    [
     "EN.dat",
-    66522253
+    66547767
    ],
    [
     "HS.dat",
-    23951627
+    23943566
    ],
    [
     "RA.dat",
-    55854386
+    55875087
    ],
    [
     "RE.dat",
-    4097419
+    4099180
    ],
    [
     "SC.dat",
-    667171
+    667971
    ]
   ],
   "layout": {
@@ -1200,5 +1188,5 @@
    "entity_type": null
   }
  },
- "bytes": 897047
+ "bytes": 897062
 }
